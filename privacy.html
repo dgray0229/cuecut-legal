@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CueCut Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --panel: #131822;
+      --border: #252d3d;
+      --text: #eef2f7;
+      --muted: #98a2b3;
+      --accent: #38bdf8;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(74, 222, 128, 0.14);
+      color: var(--green);
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; color: var(--accent); }
+    p, li { color: #d5dce6; font-size: 15px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Local-First &amp; Zero Tracking</div>
+    <h1>CueCut Privacy Policy</h1>
+    <p class="updated">Last updated: December 28, 2026</p>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        CueCut is designed to be a private, local-first video editor for macOS, iOS, and iPadOS.
+        The developer does <strong>not</strong> operate tracking servers, collect analytics, sell personal data,
+        or upload your videos, scripts, or transcripts to any developer-owned backend.
+      </p>
+    </section>
+
+    <section>
+      <h2>On-Device Processing</h2>
+      <ul>
+        <li><strong>Video, Audio &amp; Captions:</strong> Recording, trimming, color grading, audio processing, face auto-centering, and Apple Speech transcription run locally on your device.</li>
+        <li><strong>Local AI Writers:</strong> Apple Intelligence (FoundationModels) and local HTTP servers you run on your own machine (such as Ollama or LM Studio on <code>127.0.0.1</code>) never send data to the developer.</li>
+        <li><strong>Local Storage:</strong> Projects, scripts, cached stock B-roll, and encrypted API keys stay on your device (or your private iCloud container/Keychain if you enable Apple sync).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Optional Third-Party Services (Bring Your Own Key)</h2>
+      <p>
+        If you choose to configure third-party API keys in Settings—and leave Strict Offline Mode off—requests
+        go <strong>directly from your device</strong> to the provider you selected, governed by that provider's privacy policy:
+      </p>
+      <ul>
+        <li><strong>Cloud AI Providers:</strong> OpenAI, Anthropic (Claude), Google Gemini, OpenRouter, DeepSeek, xAI Grok, or a custom OpenAI-compatible URL you enter.</li>
+        <li><strong>Stock Media &amp; Audio:</strong> Openverse (no key required), Pexels, Pixabay, Unsplash, and Freesound.</li>
+      </ul>
+      <p>You can disable all outbound cloud AI and stock requests at any time using <strong>Strict Offline Mode</strong> in Settings.</p>
+    </section>
+
+    <section>
+      <h2>Device Permissions</h2>
+      <ul>
+        <li><strong>Camera &amp; Microphone:</strong> Used only when you record video or voiceover takes.</li>
+        <li><strong>Speech Recognition:</strong> Used on-device to generate word-level captions and edit timing.</li>
+        <li><strong>Photos Library:</strong> Used only when you import media or tap Save to Photos.</li>
+        <li><strong>Local Network:</strong> Used solely to discover and transfer takes, projects, and pairing-code-authenticated relay requests between your own CueCut devices over Bonjour/Wi-Fi Direct (<code>_cuecut._tcp</code>).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy? Contact us at
+        <a href="mailto:devin.gray92@gmail.com">devin.gray92@gmail.com</a>.
+      </p>
+      <p><a href="support.html">View CueCut Support &amp; FAQ →</a></p>
+    </section>
+
+    <footer>© 2026 CueCut. All rights reserved.</footer>
+  </main>
+</body>
+</html>

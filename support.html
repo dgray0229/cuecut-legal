@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CueCut Support &amp; Help</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --panel: #131822;
+      --border: #252d3d;
+      --text: #eef2f7;
+      --muted: #98a2b3;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 28px; }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; color: var(--accent); }
+    p, li { color: #d5dce6; font-size: 15px; }
+    code {
+      background: #0d1118;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 13px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CueCut Support</h1>
+    <p class="subtitle">Help, setup tips, and feedback for macOS, iOS, and iPadOS.</p>
+
+    <section>
+      <h2>Quick Start</h2>
+      <ol>
+        <li><strong>Write:</strong> Paste or speak rough notes. CueCut turns them into a script you can film.</li>
+        <li><strong>Film:</strong> Use the camera and teleprompter. Pause and redo a line, or film one take.</li>
+        <li><strong>Finish:</strong> Clean Up cuts pauses and adds captions. Check the words, pick a look, and export.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Using Local AI (Ollama or LM Studio) on macOS</h2>
+      <p>
+        CueCut connects to local AI servers over HTTP on <code>127.0.0.1</code>—even inside the Mac App Sandbox.
+        It never needs to spawn hidden terminal processes.
+      </p>
+      <ul>
+        <li><strong>Ollama:</strong> Open Ollama on your Mac (or run <code>ollama serve</code>), then click <strong>Detect</strong> in CueCut Settings. Once connected, you can download recommended models straight from Settings.</li>
+        <li><strong>LM Studio / Jan:</strong> Start the local OpenAI-compatible server (e.g. <code>http://127.0.0.1:1234/v1</code>) and click <strong>Detect</strong> under Custom Endpoint.</li>
+        <li><strong>iPhone / iPad:</strong> Use Apple Intelligence, Bring Your Own Key, or connect to your Mac via <strong>Companion Mode</strong> on the same Wi-Fi network.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>Do I need an API key to use CueCut?</strong> No. Recording, editing, on-device captions, Openverse free B-roll, and deterministic script outlines work out of the box with zero keys.</li>
+        <li><strong>Why did a local file ask to be picked again?</strong> macOS App Sandbox only allows persistent access via Security-Scoped Bookmarks. Re-selecting the folder or video once refreshes its bookmark.</li>
+        <li><strong>How do I report a TestFlight bug?</strong> Take a screenshot in the app and tap <em>Share Beta Feedback</em>, or email us with your macOS/iOS version and steps to reproduce.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact Support</h2>
+      <p>
+        Email:
+        <a href="mailto:devin.gray92@gmail.com">devin.gray92@gmail.com</a>
+      </p>
+      <p><a href="privacy.html">Read the CueCut Privacy Policy →</a></p>
+    </section>
+
+    <footer>© 2026 CueCut. All rights reserved.</footer>
+  </main>
+</body>
+</html>
